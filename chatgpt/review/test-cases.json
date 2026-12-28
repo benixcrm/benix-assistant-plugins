@@ -3,51 +3,31 @@
     {
       "description": "Find deals that stopped moving",
       "prompt": "Which deals have not moved in more than a week?",
-      "tools_triggered": [
-        "get_profile",
-        "search_opportunities"
-      ],
+      "tools_triggered": "get_profile, search_opportunities",
       "expected_behavior": "Searches open deals with inactive_days 7 and lists them with title, stage, amount in the company currency and days without change, names the company, and writes nothing."
     },
     {
       "description": "Check customer satisfaction",
       "prompt": "How was customer satisfaction this month?",
-      "tools_triggered": [
-        "get_profile",
-        "get_satisfaction"
-      ],
+      "tools_triggered": "get_profile, get_satisfaction",
       "expected_behavior": "Reports NPS, CSAT, responses and answer rate from the first day of the month to today, names the company and period, and mentions low scores if there are any. Requires a manager role."
     },
     {
       "description": "Create a follow-up task",
       "prompt": "Create a task to call Carlos tomorrow at 10 am.",
-      "tools_triggered": [
-        "get_profile",
-        "search_contacts",
-        "create_task"
-      ],
+      "tools_triggered": "get_profile, search_contacts, create_task",
       "expected_behavior": "Finds the contact (asks if more than one matches), states the task, time and company, waits for confirmation, then creates a call task linked to the contact for tomorrow at 10:00."
     },
     {
       "description": "Set up a sales funnel",
       "prompt": "Set up a quote funnel with four stages.",
-      "tools_triggered": [
-        "get_profile",
-        "list_team",
-        "create_pipeline"
-      ],
+      "tools_triggered": "get_profile, list_team, create_pipeline",
       "expected_behavior": "Proposes four open stages plus the won and lost stages, asks for the department if unclear, waits for agreement, then creates the funnel and reports its stages."
     },
     {
       "description": "Prepare a reply for approval",
       "prompt": "Prepare a reply to Camila's latest conversation.",
-      "tools_triggered": [
-        "get_profile",
-        "search_contacts",
-        "list_conversations",
-        "get_conversation",
-        "request_message"
-      ],
+      "tools_triggered": "get_profile, search_contacts, list_conversations, get_conversation, request_message",
       "expected_behavior": "Reads the conversation, shows the exact draft and waits for agreement, calls request_message, and states that nothing was sent and that the person must approve it in Benix under Integrations > Claude and ChatGPT > Messages."
     }
   ],

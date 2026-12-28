@@ -1,4 +1,5 @@
 {
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
   "mcpServers": {
     "benix": {
       "type": "streamable-http",
@@ -7,7 +8,11 @@
         "com.openai": {
           "auth": {
             "type": "oauth",
-            "client": { "mode": "cimd" }
+            "authorizationUrl": "https://app.benixcrm.com/connect/assistant",
+            "tokenUrl": "https://api.benixcrm.com/oauth/token",
+            "client": {
+              "mode": "cimd"
+            }
           }
         }
       }
