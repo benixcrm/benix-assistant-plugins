@@ -1,0 +1,15 @@
+{
+  "name": "benix-crm",
+  "displayName": "Benix CRM",
+  "version": "1.0.0",
+  "description": "Work with your Benix CRM: daily briefing, pipeline review, customer follow-ups with messages you approve, campaign drafts, CRM setup and results reports.",
+  "author": { "name": "Kactos Tecnologia" },
+  "homepage": "https://benixcrm.com",
+  "license": "MIT",
+  "keywords": ["crm", "sales", "pipeline", "contacts", "conversations", "omnichannel", "tasks", "calendar", "campaigns", "reports"],
+  "icon": "./icon.png",
+  "documentationUrl": "https://docs.benixcrm.com/ai/connect-assistants",
+  "supportUrl": "https://docs.benixcrm.com",
+  "privacyPolicyUrl": "https://benixcrm.com/en/privacy-policy",
+  "termsOfServiceUrl": "https://benixcrm.com/en/terms-of-use"
+}

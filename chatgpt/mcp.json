@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "benix": {
+      "type": "streamable-http",
+      "url": "https://api.benixcrm.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": { "mode": "cimd" }
+          }
+        }
+      }
+    }
+  }
+}

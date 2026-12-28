@@ -1,0 +1,12 @@
+{
+  "name": "benix-crm",
+  "owner": { "name": "Kactos Tecnologia" },
+  "metadata": { "description": "Plugin that connects Claude to the Benix CRM." },
+  "plugins": [
+    {
+      "name": "benix-crm",
+      "source": "./claude",
+      "description": "Work with your Benix CRM: daily briefing, pipeline review, follow-ups, campaign drafts, setup and results."
+    }
+  ]
+}

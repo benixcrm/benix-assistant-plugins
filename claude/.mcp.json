@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "benix": {
+      "type": "http",
+      "url": "https://api.benixcrm.com/mcp"
+    }
+  }
+}

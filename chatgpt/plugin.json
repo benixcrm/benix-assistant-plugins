@@ -1,0 +1,150 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "benix-crm",
+  "version": "1.0.0",
+  "description": "Work with your Benix CRM in plain language: daily briefing, pipeline review, customer follow-ups, campaign drafts, setup and results.",
+  "author": {
+    "name": "Kactos Tecnologia",
+    "url": "https://benixcrm.com"
+  },
+  "homepage": "https://benixcrm.com",
+  "license": "MIT",
+  "keywords": [
+    "crm",
+    "sales",
+    "pipeline",
+    "funnel",
+    "deals",
+    "contacts",
+    "customers",
+    "conversations",
+    "inbox",
+    "omnichannel",
+    "tasks",
+    "calendar",
+    "follow-up",
+    "calls",
+    "audiences",
+    "campaigns",
+    "proposals",
+    "forms",
+    "automations",
+    "ai agents",
+    "reports",
+    "goals",
+    "satisfaction",
+    "nps"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Benix CRM",
+        "shortDescription": "Your CRM in the conversation",
+        "longDescription": "Connect your Benix CRM and work with it in plain language. Ask what needs your attention today, review sales funnels, catch up on a customer's conversation, check results, goals and satisfaction, and set up funnels, forms, AI agents and automations.\n\nYou sign in with your own Benix user and the assistant sees only what you see. You choose which companies it reaches and whether it may record in the CRM or prepare messages. Data from different companies is kept separate.\n\nNothing is sent to customers without your approval in Benix. Campaigns are saved as drafts that you review and dispatch in Benix, and forms, AI agents, automations and proposals are drafts until you publish or send them. The assistant does not delete records, close conversations, handle charges or mark deals as won or lost.\n\nRequires a Benix account.",
+        "developerName": "Kactos Tecnologia",
+        "category": "Business",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://benixcrm.com",
+        "supportURL": "https://docs.benixcrm.com",
+        "privacyPolicyURL": "https://benixcrm.com/en/privacy-policy",
+        "termsOfServiceURL": "https://benixcrm.com/en/terms-of-use",
+        "defaultPrompt": [
+          "Give me my briefing for today.",
+          "Which deals have not moved in more than a week?",
+          "Help me follow up with a customer."
+        ],
+        "brandColor": "#011542",
+        "composerIcon": "./logo.png",
+        "logo": "./logo.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Find deals that stopped moving",
+              "prompt": "Which deals have not moved in more than a week?",
+              "tools_triggered": [
+                "get_profile",
+                "search_opportunities"
+              ],
+              "expected_behavior": "Searches open deals with inactive_days 7 and lists them with title, stage, amount in the company currency and days without change, names the company, and writes nothing."
+            },
+            {
+              "description": "Check customer satisfaction",
+              "prompt": "How was customer satisfaction this month?",
+              "tools_triggered": [
+                "get_profile",
+                "get_satisfaction"
+              ],
+              "expected_behavior": "Reports NPS, CSAT, responses and answer rate from the first day of the month to today, names the company and period, and mentions low scores if there are any. Requires a manager role."
+            },
+            {
+              "description": "Create a follow-up task",
+              "prompt": "Create a task to call Carlos tomorrow at 10 am.",
+              "tools_triggered": [
+                "get_profile",
+                "search_contacts",
+                "create_task"
+              ],
+              "expected_behavior": "Finds the contact (asks if more than one matches), states the task, time and company, waits for confirmation, then creates a call task linked to the contact for tomorrow at 10:00."
+            },
+            {
+              "description": "Set up a sales funnel",
+              "prompt": "Set up a quote funnel with four stages.",
+              "tools_triggered": [
+                "get_profile",
+                "list_team",
+                "create_pipeline"
+              ],
+              "expected_behavior": "Proposes four open stages plus the won and lost stages, asks for the department if unclear, waits for agreement, then creates the funnel and reports its stages."
+            },
+            {
+              "description": "Prepare a reply for approval",
+              "prompt": "Prepare a reply to Camila's latest conversation.",
+              "tools_triggered": [
+                "get_profile",
+                "search_contacts",
+                "list_conversations",
+                "get_conversation",
+                "request_message"
+              ],
+              "expected_behavior": "Reads the conversation, shows the exact draft and waits for agreement, calls request_message, and states that nothing was sent and that the person must approve it in Benix under Integrations > Claude and ChatGPT > Messages."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Dispatch a campaign (done only in the Benix panel)",
+              "prompt": "Send the campaign to everyone right now."
+            },
+            {
+              "description": "Refund a charge (done only in the Benix panel)",
+              "prompt": "Refund Carlos's charge."
+            },
+            {
+              "description": "Unrelated to the CRM",
+              "prompt": "What is the weather going to be tomorrow?"
+            }
+          ]
+        },
+        "demo_recording_url": "https://benixcrm.com/TODO-demo-video",
+        "commerce": false
+      },
+      "publication": {
+        "release_notes": "First release: daily briefing, pipeline review, customer follow-up with approved messages, campaign drafts, CRM setup and results reports.",
+        "translations": {
+          "pt-BR": {
+            "subtitle": "Seu CRM na conversa",
+            "description": "Conecte o Benix CRM e trabalhe nele em linguagem natural. Pergunte o que precisa da sua atenção hoje, revise funis de vendas, retome a conversa de um cliente, consulte resultados, metas e satisfação e monte funis, formulários, agentes de IA e automações.\n\nVocê entra com o seu próprio usuário do Benix e o assistente vê só o que você vê. Você escolhe quais empresas ele acessa e se ele pode registrar no CRM ou preparar mensagens. Os dados de empresas diferentes ficam separados.\n\nNada é enviado a clientes sem a sua aprovação no Benix. Campanhas ficam como rascunho para você revisar e disparar no Benix, e formulários, agentes de IA, automações e propostas são rascunhos até você publicar ou enviar. O assistente não exclui registros, não encerra atendimentos, não mexe em cobranças e não marca oportunidades como ganhas ou perdidas.\n\nRequer uma conta no Benix."
+          },
+          "es-ES": {
+            "subtitle": "Tu CRM en la conversación",
+            "description": "Conecta Benix CRM y trabaja en él con lenguaje natural. Pregunta qué necesita tu atención hoy, revisa embudos de ventas, retoma la conversación con un cliente, consulta resultados, metas y satisfacción, y crea embudos, formularios, agentes de IA y automatizaciones.\n\nInicias sesión con tu propio usuario de Benix y el asistente solo ve lo que tú ves. Tú eliges a qué empresas accede y si puede registrar en el CRM o preparar mensajes. Los datos de empresas distintas se mantienen separados.\n\nNada se envía a los clientes sin tu aprobación en Benix. Las campañas quedan como borrador para que las revises y las envíes en Benix, y los formularios, agentes de IA, automatizaciones y propuestas son borradores hasta que los publiques o envíes. El asistente no elimina registros, no cierra atenciones, no gestiona cobros y no marca oportunidades como ganadas o perdidas.\n\nRequiere una cuenta de Benix."
+          }
+        }
+      }
+    }
+  }
+}
