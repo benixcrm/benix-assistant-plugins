@@ -42,7 +42,7 @@
         "shortDescription": "Your CRM in the conversation",
         "longDescription": "Connect your Benix CRM and work with it in plain language. Ask what needs your attention today, review sales funnels, catch up on a customer's conversation, check results, goals and satisfaction, and set up funnels, forms, AI agents and automations.\n\nYou sign in with your own Benix user and the assistant sees only what you see. You choose which companies it reaches and whether it may record in the CRM or prepare messages. Data from different companies is kept separate.\n\nNothing is sent to customers without your approval in Benix. Campaigns are saved as drafts that you review and dispatch in Benix, and forms, AI agents, automations and proposals are drafts until you publish or send them. The assistant does not delete records, close conversations, handle charges or mark deals as won or lost.\n\nRequires a Benix account.",
         "developerName": "Kactos Tecnologia",
-        "category": "Business",
+        "category": "Productivity",
         "capabilities": [
           "Read",
           "Write"
