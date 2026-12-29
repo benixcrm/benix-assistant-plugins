@@ -5,7 +5,7 @@ Plugins that connect Claude and ChatGPT to the Benix CRM through its remote MCP 
 | Folder | Contents |
 |---|---|
 | `claude/` | Claude plugin: skills, slash commands, server configuration |
-| `chatgpt/` | ChatGPT plugin: manifest, server configuration, skills, review material |
+| `chatgpt/` | ChatGPT plugin: manifest, server configuration, skills |
 | `.claude-plugin/` | Marketplace catalog for Claude Code |
 
 ## Install
