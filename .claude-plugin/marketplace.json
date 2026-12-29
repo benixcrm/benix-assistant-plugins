@@ -1,6 +1,6 @@
 {
   "name": "benix-crm",
-  "owner": { "name": "Kactos Tecnologia" },
+  "owner": { "name": "Benix CRM" },
   "metadata": { "description": "Plugin that connects Claude to the Benix CRM." },
   "plugins": [
     {

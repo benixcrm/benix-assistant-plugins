@@ -1,9 +1,9 @@
 {
   "name": "benix-crm",
   "displayName": "Benix CRM",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Work with your Benix CRM: daily briefing, pipeline review, customer follow-ups with messages you approve, campaign drafts, CRM setup and results reports.",
-  "author": { "name": "Kactos Tecnologia" },
+  "author": { "name": "Benix CRM", "url": "https://benixcrm.com" },
   "homepage": "https://benixcrm.com",
   "repository": "https://github.com/benixcrm/benix-assistant-plugins",
   "license": "MIT",
