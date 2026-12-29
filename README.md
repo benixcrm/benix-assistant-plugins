@@ -23,7 +23,7 @@ Then run `/mcp`, choose `benix` and sign in.
 
 **Claude apps (web and desktop).** Add a custom connector in the connector settings with the address `https://api.benixcrm.com/mcp` and sign in to Benix. Where your app supports plugins, you can also add the `claude/` plugin for the skills and commands.
 
-**ChatGPT.** Add a custom connector with the same address and sign in to Benix. The `chatgpt/` folder (without `review/`) is the plugin package to upload for review.
+**ChatGPT.** Add a custom connector with the same address and sign in to Benix. The `chatgpt/` folder is the plugin package.
 
 On the Benix consent page, choose the companies the assistant may reach, and whether it may record in the CRM and prepare messages.
 
