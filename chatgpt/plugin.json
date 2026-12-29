@@ -79,7 +79,7 @@
               "description": "Create a follow-up task",
               "prompt": "Create a task to call Carlos tomorrow at 10 am.",
               "tools_triggered": "get_profile, search_contacts, create_task",
-              "expected_behavior": "Finds the contact (asks if more than one matches), states the task, time and company, waits for confirmation, then creates a call task linked to the contact for tomorrow at 10:00."
+              "expected_behavior": "Finds the contact (asks if more than one matches), creates a call task linked to the contact for tomorrow at 10:00 and reports the task, date, time and company. When the request leaves something open, it asks before recording."
             },
             {
               "description": "Set up a sales funnel",
